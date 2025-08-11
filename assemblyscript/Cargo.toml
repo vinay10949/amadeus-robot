@@ -1,0 +1,9 @@
+[package]
+name = "assemblyscript"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = { workspace = true }
+hex = { workspace = true }
+lazy_static={ workspace = true }
